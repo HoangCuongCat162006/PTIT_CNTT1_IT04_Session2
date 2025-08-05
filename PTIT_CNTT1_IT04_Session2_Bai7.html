@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const formatData = (dateStr) => {
+        const date = new Date(dateStr);
+
+        let day = date.getDate();
+        let month = date.getMonth() + 1;
+        let year = date.getFullYear();
+
+        if (day < 10) {
+          day = "0" + day;
+        }
+
+        if (month < 10) {
+          month = "0" + month;
+        }
+
+        return `${day}/${month}/${year}`;
+      };
+
+      const result = formatData(new Date());
+      console.log("Ngày hiện tại : ", result);
+    </script>
+  </body>
+</html>

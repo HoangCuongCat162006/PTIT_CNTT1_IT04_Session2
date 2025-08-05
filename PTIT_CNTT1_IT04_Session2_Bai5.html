@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const phoneBooks = [];
+
+      const addContacts = (name, phone, email) => {
+        const contact = {
+          name: name,
+          phone: phone,
+          email: email,
+        };
+        phoneBooks.push(contact);
+      };
+
+      const displayContact = () => {
+        console.log("Danh Bạ : ");
+        for (let contact of phoneBooks) {
+          console.log("Tên :", contact.name);
+          console.log("Số điện thoại :", contact.phone);
+          console.log("Email :", contact.email);
+        }
+      };
+
+      addContacts("Cat", "012345678", "cat@gmail.com ");
+      addContacts("Vinh", "011325132", "vinhngu@gmail.com");
+      addContacts("Quan", "012345678", "quan@gmail.com");
+
+      displayContact();
+    </script>
+  </body>
+</html>
